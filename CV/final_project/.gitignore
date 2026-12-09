@@ -2,6 +2,5 @@
 .venv/
 __pycache__/
 /data/
-/runs/
-/weights/
+/runs/pilot_cpu_evidence/examples/
 /Russian License Plates Detector.v2-accurate-polygon-annotation.coco.zip
