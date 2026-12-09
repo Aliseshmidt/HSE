@@ -1,0 +1,7 @@
+.DS_Store
+.venv/
+__pycache__/
+/data/
+/runs/
+/weights/
+/Russian License Plates Detector.v2-accurate-polygon-annotation.coco.zip
